@@ -23,7 +23,7 @@ Embed Metabase dashboards and questions inside Frappe / ERPNext with role-based 
 cd ~/frappe-bench
 
 # Get the app
-bench get-app https://github.com/your-org/frappe_metabase.git
+bench get-app https://github.com/sakshi736/frappe_metabase.git
 
 # Install on your site
 bench --site your-site.local install-app frappe_metabase

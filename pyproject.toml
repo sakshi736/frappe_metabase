@@ -8,6 +8,11 @@ requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
 
+[project.urls]
+Homepage = "https://github.com/sakshi736/frappe_metabase"
+Repository = "https://github.com/sakshi736/frappe_metabase.git"
+Issues = "https://github.com/sakshi736/frappe_metabase/issues"
+
 [build-system]
 requires = ["flit_core >=3.4,<4"]
 build-backend = "flit_core.buildapi"

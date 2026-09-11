@@ -8,7 +8,7 @@ Thanks for your interest in contributing! Here's how to get started.
 2. Clone this app:
    ```bash
    cd ~/frappe-bench
-   bench get-app https://github.com/your-org/frappe_metabase.git
+   bench get-app https://github.com/sakshi736/frappe_metabase.git
    bench --site your-site.local install-app frappe_metabase
    ```
 3. Have a Metabase instance running (Docker is easiest for dev):
